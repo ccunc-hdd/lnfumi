@@ -57,8 +57,8 @@
     },
     {
       "path": "database/lnfumi.sql",
-      "sizeBytes": 33189360,
-      "sha256": "0d20b9eb3111f6b66ba30e4f1aea1f8caf84f23869da862388ea03fc3036e2bf"
+      "sizeBytes": 33189669,
+      "sha256": "68b2fb140841add277f51710690cfc74afd23f2f6009808f34c389afe04fdad1"
     },
     {
       "path": "frontend/landing/lnfumi/01/index.html",
