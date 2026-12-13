@@ -1,0 +1,627 @@
+
+.kmz-page[data-v-c482f9ed] {
+  --fc-primary: #1B5FA8;
+  --fc-primary-deep: #0B2A52;
+  --fc-primary-light: #7FB6E8;
+  --fc-bg: #F5F8FC;
+  --fc-surface: #FFFFFF;
+  --fc-border: #E3ECF7;
+  --fc-text: #06122A;
+  --fc-text-sub: #5B6B82;
+  --fc-head-title: #12386E;
+  --fc-head-sub: #7B8BA3;
+  --fc-success: #2E9E5B;
+  --fc-warning: #D98A1F;
+  --fc-danger: #C24B4B;
+  --fc-disabled: #B9C4D4;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  min-height: 0;
+  background: var(--fc-bg);
+  color: var(--fc-text);
+  overflow-x: hidden;
+  font-size: 14px;
+}
+.kmz-top[data-v-c482f9ed] {
+  position: sticky;
+  top: 0;
+  z-index: 6;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 64px;
+  padding: 0 16px;
+  flex: 0 0 64px;
+  background: linear-gradient(120deg, #EAF3FF, #F7FBFF 55%, #EEF7FF);
+  border-bottom: 1px solid #DCE9FA;
+}
+.kmz-top__ctx[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 0;
+}
+.kmz-top__field[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.kmz-top__cap[data-v-c482f9ed] {
+  font-size: 12px;
+  color: var(--fc-head-sub);
+}
+.kmz-top__meta[data-v-c482f9ed] {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-left: auto;
+}
+.kmz-top__time[data-v-c482f9ed] {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--fc-head-title);
+}
+.kmz-top__chip[data-v-c482f9ed] {
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid #DBE8FA;
+  font-size: 12px;
+  color: #5B6D86;
+}
+.kmz-sel[data-v-c482f9ed] {
+  width: 240px;
+}
+.kmz-sel--sess[data-v-c482f9ed] {
+  width: 268px;
+}
+.kmz-sel--group[data-v-c482f9ed] {
+  width: 100%;
+}
+.kmz-btn[data-v-c482f9ed] {
+  border-radius: 10px;
+  border: 1px solid var(--fc-border);
+  background: var(--fc-surface);
+  color: var(--fc-text);
+  padding: 7px 14px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, box-shadow 160ms ease, transform 120ms ease;
+}
+.kmz-btn[data-v-c482f9ed]:hover {
+  border-color: var(--fc-primary);
+  background: #F6F9FF;
+  box-shadow: 0 2px 8px rgba(6, 18, 42, .08);
+}
+.kmz-btn[data-v-c482f9ed]:disabled {
+  cursor: not-allowed;
+  color: var(--fc-disabled);
+  border-color: var(--fc-border);
+  background: #F7F9FC;
+  box-shadow: none;
+}
+.kmz-btn--primary[data-v-c482f9ed] {
+  border-color: transparent;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #1B5FA8, #2E7BC4);
+}
+.kmz-btn--primary[data-v-c482f9ed]:hover {
+  background: linear-gradient(135deg, #1F6BB8, #3586CF);
+  color: #FFFFFF;
+}
+.kmz-btn--primary[data-v-c482f9ed]:disabled {
+  background: #C8D6E8;
+  color: #FFFFFF;
+}
+.kmz-btn--danger[data-v-c482f9ed] {
+  border-color: transparent;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #C24B4B, #D96363);
+}
+.kmz-btn--danger[data-v-c482f9ed]:disabled {
+  background: #E0C9C9;
+  color: #FFFFFF;
+}
+.kmz-btn--ghost[data-v-c482f9ed] {
+  background: rgba(255, 255, 255, .72);
+}
+.kmz-btn--mini[data-v-c482f9ed] {
+  padding: 5px 10px;
+  font-size: 12px;
+  border-radius: 8px;
+}
+.kmz-spin[data-v-c482f9ed] {
+  display: inline-block;
+  margin-right: 4px;
+  transition: transform 400ms ease;
+}
+.kmz-spin.is-on[data-v-c482f9ed] {
+  animation: kmz-rotate-c482f9ed 900ms linear infinite;
+}
+@keyframes kmz-rotate-c482f9ed {
+from { transform: rotate(0deg);
+}
+to { transform: rotate(360deg);
+}
+}
+.kmz-body[data-v-c482f9ed] {
+  display: grid;
+  grid-template-columns: 316px minmax(0, 1fr) 336px;
+  gap: 14px;
+  padding: 14px 16px 16px;
+  flex: 1 1 auto;
+  min-height: 0;
+}
+.kmz-col[data-v-c482f9ed] {
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  background: var(--fc-surface);
+  border: 1px solid var(--fc-border);
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(6, 18, 42, .06);
+  overflow: hidden;
+}
+.kmz-col--check[data-v-c482f9ed] {
+  border-color: #E9F0FA;
+}
+.kmz-col__head[data-v-c482f9ed] {
+  flex: 0 0 auto;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  padding: 10px 12px 8px;
+  background: linear-gradient(135deg, #FFFFFF 0%, #EEF5FF 100%);
+  border-bottom: 1px solid var(--fc-border);
+}
+.kmz-col__line[data-v-c482f9ed] {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+}
+.kmz-col__ttl[data-v-c482f9ed] {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--fc-head-title);
+}
+.kmz-col__num[data-v-c482f9ed] {
+  font-size: 24px;
+  line-height: 1;
+  font-weight: 800;
+  color: var(--fc-primary);
+}
+.kmz-col__sub[data-v-c482f9ed] {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-col__sub b[data-v-c482f9ed] {
+  color: var(--fc-warning);
+}
+.kmz-col__hint[data-v-c482f9ed] {
+  margin: 6px 0 0;
+  font-size: 12px;
+  color: var(--fc-head-sub);
+  line-height: 1.5;
+}
+.kmz-col__tools[data-v-c482f9ed] {
+  display: flex;
+  gap: 6px;
+  padding: 8px 12px;
+  flex-wrap: wrap;
+  border-bottom: 1px dashed var(--fc-border);
+}
+.kmz-col__tools--tight[data-v-c482f9ed] {
+  padding: 8px 0 0;
+  border-bottom: 0;
+}
+.kmz-col__body[data-v-c482f9ed] {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 8px;
+}
+.kmz-col__body[data-v-c482f9ed]::-webkit-scrollbar {
+  width: 6px;
+}
+.kmz-col__body[data-v-c482f9ed]::-webkit-scrollbar-thumb {
+  background: #D7E3F3;
+  border-radius: 999px;
+}
+.kmz-col__foot[data-v-c482f9ed] {
+  flex: 0 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 8px 10px;
+  border-top: 1px solid var(--fc-border);
+  background: #FBFDFF;
+}
+.kmz-list[data-v-c482f9ed] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.kmz-card[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--fc-border);
+  border-radius: 10px;
+  background: var(--fc-surface);
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease, box-shadow 160ms ease;
+}
+.kmz-card[data-v-c482f9ed]:hover {
+  background: #F6F9FF;
+  border-color: #CFE0F5;
+}
+.kmz-card.is-locked[data-v-c482f9ed] {
+  opacity: .72;
+  cursor: default;
+}
+.kmz-card.is-active[data-v-c482f9ed] {
+  border-left: 3px solid var(--fc-primary);
+  background: linear-gradient(135deg, rgba(27, 95, 168, .06), #FFFFFF);
+  box-shadow: 0 4px 12px rgba(22, 93, 255, .12);
+}
+.kmz-card.is-flash[data-v-c482f9ed] {
+  border-color: var(--fc-warning);
+  box-shadow: 0 0 0 3px rgba(217, 138, 31, .18);
+}
+.kmz-card__box[data-v-c482f9ed] {
+  flex: 0 0 auto;
+}
+.kmz-card__main[data-v-c482f9ed] {
+  flex: 1 1 auto;
+  min-width: 0;
+}
+.kmz-card__t1[data-v-c482f9ed] {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 13px;
+}
+.kmz-card__t1 b[data-v-c482f9ed] {
+  font-weight: 700;
+}
+.kmz-card__t2[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 2px;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-card__time[data-v-c482f9ed] {
+  color: var(--fc-text-sub);
+}
+.kmz-mono[data-v-c482f9ed] {
+  font-family: Consolas, Menlo, monospace;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-tag[data-v-c482f9ed] {
+  flex: 0 0 auto;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 12px;
+  line-height: 18px;
+  background: rgba(91, 107, 130, .12);
+  color: var(--fc-text-sub);
+}
+.kmz-tag--ok[data-v-c482f9ed] {
+  background: rgba(46, 158, 91, .12);
+  color: var(--fc-success);
+}
+.kmz-tag--warn[data-v-c482f9ed] {
+  background: rgba(217, 138, 31, .12);
+  color: var(--fc-warning);
+}
+.kmz-tag--danger[data-v-c482f9ed] {
+  background: rgba(194, 75, 75, .12);
+  color: var(--fc-danger);
+}
+.kmz-tag--info[data-v-c482f9ed] {
+  background: rgba(27, 95, 168, .12);
+  color: var(--fc-primary);
+}
+.kmz-tabs[data-v-c482f9ed] {
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  padding: 6px 12px 12px;
+}
+.kmz-tabs[data-v-c482f9ed] .el-tabs__header {
+  margin-bottom: 8px;
+}
+.kmz-tabs[data-v-c482f9ed] .el-tabs__content {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: hidden;
+}
+.kmz-tabs[data-v-c482f9ed] .el-tab-pane {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+.kmz-trio[data-v-c482f9ed] {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.kmz-trio__i[data-v-c482f9ed] {
+  padding: 8px 10px;
+  border-radius: 10px;
+  border-left: 4px solid var(--fc-primary);
+  background: linear-gradient(135deg, #FFFFFF 0%, #EEF5FF 100%);
+}
+.kmz-trio__i span[data-v-c482f9ed] {
+  display: block;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-trio__i b[data-v-c482f9ed] {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--fc-head-title);
+}
+.kmz-trio__i.is-neg[data-v-c482f9ed] {
+  border-left-color: var(--fc-danger);
+}
+.kmz-trio__i.is-neg b[data-v-c482f9ed] {
+  color: var(--fc-danger);
+}
+.kmz-chips[data-v-c482f9ed] {
+  display: flex;
+  gap: 6px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.kmz-chip[data-v-c482f9ed] {
+  border: 1px solid #DBE8FA;
+  background: #FFFFFF;
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 12px;
+  color: #5B6D86;
+  cursor: pointer;
+  transition: background 160ms ease, color 160ms ease, border-color 160ms ease;
+}
+.kmz-chip b[data-v-c482f9ed] {
+  margin-left: 4px;
+  color: #1F6FEB;
+}
+.kmz-chip[data-v-c482f9ed]:hover {
+  border-color: var(--fc-primary);
+}
+.kmz-chip.is-on[data-v-c482f9ed] {
+  background: rgba(27, 95, 168, .1);
+  border-color: var(--fc-primary);
+  color: var(--fc-primary);
+}
+.kmz-verdict[data-v-c482f9ed] {
+  margin: 8px 0;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: #F6F9FF;
+  border: 1px dashed #CFE0F5;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+  line-height: 1.6;
+}
+.kmz-diff__body[data-v-c482f9ed] {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow-y: auto;
+}
+.kmz-diff__body[data-v-c482f9ed]::-webkit-scrollbar {
+  width: 6px;
+}
+.kmz-diff__body[data-v-c482f9ed]::-webkit-scrollbar-thumb {
+  background: #D7E3F3;
+  border-radius: 999px;
+}
+.kmz-drow-list[data-v-c482f9ed] {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.kmz-drow[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border: 1px solid #E9F0FA;
+  border-radius: 10px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: background 160ms ease, border-color 160ms ease;
+}
+.kmz-drow[data-v-c482f9ed]:hover {
+  background: #F6F9FF;
+  border-color: #CFE0F5;
+}
+.kmz-drow.is-flash[data-v-c482f9ed] {
+  border-color: var(--fc-warning);
+  box-shadow: 0 0 0 3px rgba(217, 138, 31, .18);
+}
+.kmz-drow__meta[data-v-c482f9ed] {
+  margin-left: auto;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-state[data-v-c482f9ed] {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 32px 16px;
+  text-align: center;
+  color: var(--fc-text-sub);
+  font-size: 12px;
+}
+.kmz-state b[data-v-c482f9ed] {
+  font-size: 14px;
+  color: var(--fc-text);
+}
+.kmz-skel[data-v-c482f9ed] {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 6px;
+}
+.kmz-skel i[data-v-c482f9ed] {
+  display: block;
+  height: 44px;
+  border-radius: 10px;
+  background: linear-gradient(90deg, #EEF3FA 0%, #F7FAFE 50%, #EEF3FA 100%);
+  animation: kmz-shimmer-c482f9ed 1.4s ease-in-out infinite;
+}
+@keyframes kmz-shimmer-c482f9ed {
+0% { opacity: .55;
+}
+50% { opacity: 1;
+}
+100% { opacity: .55;
+}
+}
+.kmz-voucher[data-v-c482f9ed] {
+  padding: 4px 2px;
+  overflow-y: auto;
+}
+.kmz-voucher__head[data-v-c482f9ed] {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px dashed var(--fc-border);
+}
+.kmz-voucher__ttl[data-v-c482f9ed] {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--fc-head-title);
+}
+.kmz-voucher__no[data-v-c482f9ed] {
+  font-size: 12px;
+  color: var(--fc-head-sub);
+}
+.kmz-voucher__grid[data-v-c482f9ed] {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 16px;
+  margin: 12px 0;
+}
+.kmz-voucher__grid dt[data-v-c482f9ed] {
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-voucher__grid dd[data-v-c482f9ed] {
+  margin: 2px 0 0;
+  font-size: 13px;
+  color: var(--fc-text);
+}
+.kmz-voucher__num[data-v-c482f9ed] {
+  font-size: 22px;
+  font-weight: 800;
+  color: var(--fc-primary);
+}
+.kmz-voucher__foot[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding-top: 8px;
+  border-top: 1px dashed var(--fc-border);
+}
+.kmz-voucher__tip[data-v-c482f9ed] {
+  font-size: 12px;
+  color: var(--fc-head-sub);
+}
+.kmz-dlg__lead[data-v-c482f9ed] {
+  margin: 0 0 8px;
+  font-size: 13px;
+  color: var(--fc-text-sub);
+}
+.kmz-dlg__list[data-v-c482f9ed] {
+  list-style: none;
+  margin: 0 0 10px;
+  padding: 0;
+  max-height: 220px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.kmz-dlg__list li[data-v-c482f9ed] {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 8px;
+  border-radius: 8px;
+  background: #F7FAFE;
+  font-size: 13px;
+}
+.kmz-dlg__tip[data-v-c482f9ed] {
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: var(--fc-text-sub);
+}
+.kmz-check__idle[data-v-c482f9ed] {
+  margin: 0;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+.kmz-check__ok[data-v-c482f9ed] {
+  margin: 0;
+  font-size: 12px;
+  color: var(--fc-success);
+}
+.kmz-check__bad[data-v-c482f9ed] {
+  margin: 0;
+  font-size: 12px;
+  color: var(--fc-danger);
+}
+.kmz-check__meta[data-v-c482f9ed] {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: var(--fc-text-sub);
+}
+@media (max-width: 1440px) {
+.kmz-body[data-v-c482f9ed] {
+    grid-template-columns: 276px minmax(0, 1fr) 296px;
+}
+}
+@media (max-width: 1280px) {
+.kmz-body[data-v-c482f9ed] {
+    grid-template-columns: 260px minmax(0, 1fr) 268px;
+}
+.kmz-sel[data-v-c482f9ed] {
+    width: 190px;
+}
+.kmz-sel--sess[data-v-c482f9ed] {
+    width: 210px;
+}
+}
+@media (prefers-reduced-motion: reduce) {
+.kmz-btn[data-v-c482f9ed],
+  .kmz-card[data-v-c482f9ed],
+  .kmz-chip[data-v-c482f9ed],
+  .kmz-drow[data-v-c482f9ed] {
+    transition: none;
+}
+.kmz-skel i[data-v-c482f9ed] {
+    animation: none;
+}
+}

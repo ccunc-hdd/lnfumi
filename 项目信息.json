@@ -1,0 +1,69 @@
+{
+  "schemaVersion": "1.1",
+  "systemName": "高校在线考试管理系统",
+  "systemKey": "lnfumi",
+  "appId": "382330117550116864",
+  "projectName": "高校在线考试管理系统",
+  "projectUrl": "https://gitee.com/ccunc-hdd/lnfumi",
+  "repoUrl": "https://gitee.com/ccunc-hdd/lnfumi.git",
+  "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceProjectUrl": "https://gitee.com/ccunc-hdd/AIcode",
+  "sourceBranch": "dev",
+  "defaultBranch": "master",
+  "branch": "master",
+  "projectFolder": "lnfumi",
+  "version": "V1.0.0",
+  "license": "MIT",
+  "licenseFile": "LICENSE",
+  "releaseTime": "2026-12-13 10:38:00",
+  "provider": "北京苏柏亚科技有限公司",
+  "industry": "教育培训",
+  "summary": "AI 高校在线考试系统：7 个子系统、25 个模块、81 个页面收在一套考务数据上，24 个智能体在组卷、排考、阅卷与核定环节先核，岗位再签。",
+  "description": "高校在线考试管理系统：面向本科院校与职业院校教务处的 AI 原生考务系统，覆盖考试基础数据、题库、试卷、考试组织、学生在线考试、教师阅卷、数据分析 7 个子系统 25 个模块，以六类主记录打通组卷、排考、作答、阅卷与出分；卷面求和、名单勾对、评分差异与成绩核定全程留痕；24 个智能体先核、关键动作人工确认。基于慧点点低代码底座 + DSH + OCTOP，零代码可配置。本仓库只含应用包，需与开源平台 ccunc-hdd/AIcode 的 dev 分支合并后运行。",
+  "credentials": {
+    "sanitized": true,
+    "report": "凭证清理报告.json",
+    "placeholders": {
+      "apiKey": "MOCK_API_KEY_PLACEHOLDER",
+      "dbPassword": "MOCK_DB_PASSWORD_PLACEHOLDER",
+      "shareToken": "MOCK_SHARE_TOKEN_PLACEHOLDER",
+      "userPassword": "MOCK_USER_PASSWORD_PLACEHOLDER",
+      "initPassword": "MOCK_INIT_PASSWORD_PLACEHOLDER",
+      "mcpSecret": "MOCK_MCP_SECRET_PLACEHOLDER",
+      "smsAccount": "MOCK_SMS_ACCOUNT",
+      "smsPassword": "MOCK_SMS_PASSWORD",
+      "credential": "MOCK_CREDENTIAL_PLACEHOLDER",
+      "initialPassword": "内置管理员 admin 初始口令 admin123，首次登录后立即修改",
+      "adminPassword": "admin 的 password 为 admin123 的 BCrypt 哈希"
+    },
+    "note": "MOCK_*（含短信平台账号/密码）均为模拟占位符，不是真实可用凭证；SQL 中占位符附近已加注释，部署时必须替换为真实配置。唯一例外：内置管理员 admin 的初始口令为 admin123（BCrypt 哈希），首次登录后立即修改。"
+  },
+  "database": {
+    "file": "database/lnfumi.sql",
+    "databaseName": "db_lnfumi",
+    "charset": "utf8mb4"
+  },
+  "frontend": {
+    "modules": "frontend/modules/lnfumi",
+    "landing": "frontend/landing/lnfumi"
+  },
+  "urls": {
+    "company": "http://www.ccunc.com/",
+    "project": "https://gitee.com/ccunc-hdd/lnfumi",
+    "landingPc": "http://sopia.cc/libs/lnfumi/index.html",
+    "landingMobile": "http://sopia.cc/libs/lnfumi/index_m.html",
+    "appMarket": "http://sopia.cc/app/kxltki/portal/dynamic/lc_yysc/visitor-yysc",
+    "suiteMarket": "http://sopia.cc/app/kxltki/portal/dynamic/lc_tjsc/visitor-tjsc",
+    "sourceProject": "https://gitee.com/ccunc-hdd/AIcode",
+    "repo": "https://gitee.com/ccunc-hdd/lnfumi.git"
+  },
+  "deployment": {
+    "requires": [
+      "AIcode 开源平台 dev 分支源码",
+      "本应用项目 lnfumi"
+    ],
+    "mergeCommand": "git checkout dev && git remote add app https://gitee.com/ccunc-hdd/lnfumi.git && git fetch app && git read-tree --prefix=lnfumi/ -u app/master",
+    "importCommand": "mysql -u root -p db_lnfumi < lnfumi/database/lnfumi.sql",
+    "frontendCopy": "cp -r lnfumi/frontend/modules/lnfumi huidiandian-ui/public/modules/"
+  }
+}
