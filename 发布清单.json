@@ -32,8 +32,8 @@
     },
     {
       "path": "README.md",
-      "sizeBytes": 14292,
-      "sha256": "10b65a1eb8c02a2fbd4fb86719625440582ce7158a48848eb1a22cb7dc2bb6f5"
+      "sizeBytes": 14303,
+      "sha256": "e6c0f93112fcbf4edbea4a6cff9332025b71d1ae11530514193f63f3a505acff"
     },
     {
       "path": "_export/lnfumi.zip",
@@ -2992,8 +2992,8 @@
     },
     {
       "path": "项目信息.json",
-      "sizeBytes": 3759,
-      "sha256": "39f77448400981fe3d7c36d603536c94e4641111c57a6aa231c9f4caf9793014"
+      "sizeBytes": 3770,
+      "sha256": "62d1e4bb27923b399e3caa19b44cb52d8c8c1aa64e7d08adf31228f6fc8d8479"
     }
   ]
 }
